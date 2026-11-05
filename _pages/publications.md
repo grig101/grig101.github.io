@@ -6,11 +6,13 @@ author_profile: true
 ---
 2026
 ------
-Mitroi D., Nichiforov C., Stamatescu I., Stamatescu G., Physics-Informed Forecasting of Short Circuit Current Waveforms in LVDC Microgrids, 30th International Conference on System Theory, Control and Computing, ICSTCC 2026, October 21-24, Iasi, Romania. [PDF](/files/icstcc26_sc_lvdc.pdf) accepted
+Mitroi D., Nichiforov C., Stamatescu I., Stamatescu G., Physics-Informed Forecasting of Short Circuit Current Waveforms in LVDC Microgrids, 30th International Conference on System Theory, Control and Computing, ICSTCC 2026, October 21-24, Iasi, Romania. [PDF](/files/icstcc26_sc_lvdc.pdf) 
 
-Pletea-Marinescu V., Pavel M.-D., Stamatescu G., AI4WINE: A Generative Machine Learning Benchmark for Wine Quality Classification, 30th International Conference on System Theory, Control and Computing, ICSTCC 2026, October 21-24, Iasi, Romania. [PDF](/files/icstcc26_wine.pdf) accepted
+Pletea-Marinescu V., Pavel M.-D., Stamatescu G., AI4WINE: A Generative Machine Learning Benchmark for Wine Quality Classification, 30th International Conference on System Theory, Control and Computing, ICSTCC 2026, October 21-24, Iasi, Romania. [PDF](/files/icstcc26_wine.pdf) 
 
-Craioveanu M., Stamatescu G., Decoding UXO Visual Signatures: A Comparative Study of Feature Extraction and Classifiers, 30th International Conference on System Theory, Control and Computing, ICSTCC 2026, October 21-24, Iasi, Romania. [PDF](/files/icstcc26_uxo.pdf) accepted
+Craioveanu M., Stamatescu G., Decoding UXO Visual Signatures: A Comparative Study of Feature Extraction and Classifiers, 30th International Conference on System Theory, Control and Computing, ICSTCC 2026, October 21-24, Iasi, Romania. [PDF](/files/icstcc26_uxo.pdf) 
+
+Tan, L., Zhao, H., Chai, J., Zhang, X., Stamatescu, G. (2026). A Multi-UAV Cooperative Navigation Method Based on Policy Decomposition Structure. Preprint of an article published in Unmanned Systems, DOI 10.1142/S2301385028500719. [PDF](/files/multiuav_navigation_preprint.pdf) 
 
 Craioveanu M., Stamatescu G., From Manual to Real-World: Deep Unfolded Neural Network for Cross-Domain UXO Retrieval, European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases, ECML PKDD 2026, September 7-11, Naples, Italy. [PDF](/files/ecmlpkdd26.pdf)
 
