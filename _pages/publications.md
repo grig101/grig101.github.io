@@ -6,6 +6,8 @@ author_profile: true
 ---
 2026
 ------
+Mitroi D., Stamatescu I., Stamatescu G., Direct Multi-Step Forecasting of LVDC Short Circuit Current Trajectories from Raw Waveforms, IEEE 2026 14th International Conference on Systems and Control (ICSC'2026), December 16-18, Porto, Portugal. [PDF](/files/icsc26.pdf) accepted
+
 Mitroi D., Nichiforov C., Stamatescu I., Stamatescu G., Physics-Informed Forecasting of Short Circuit Current Waveforms in LVDC Microgrids, 30th International Conference on System Theory, Control and Computing, ICSTCC 2026, October 21-24, Iasi, Romania. [PDF](/files/icstcc26_sc_lvdc.pdf) 
 
 Pletea-Marinescu V., Pavel M.-D., Stamatescu G., AI4WINE: A Generative Machine Learning Benchmark for Wine Quality Classification, 30th International Conference on System Theory, Control and Computing, ICSTCC 2026, October 21-24, Iasi, Romania. [PDF](/files/icstcc26_wine.pdf) 
