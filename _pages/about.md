@@ -22,6 +22,7 @@ We carry out interdisciplinary research at the interface of automation and indus
 
 News
 ------
+* [12/26] Serving as Panel Chair of [IEEE EDUCON 2027](https://educon-conference.org/2027) and Publication Committee of [IEEE ICE 2027](https://ice-conference.org)
 * [5/26] Elevated to [Association of Computing Machiery (ACM)](https://www.acm.org/) Senior Member
 * [1/26] Began serving as [IEEE Romania Section](https://romania.ieeer8.org) Chair
 * [1/26] Started the [COBOTSVETMED](https://www.cobotsvetmed.eu) "Collaborative Robots Vocational Training in Algeria and Tunisia " Erasmus+ Capacity building in the field of Vocational Education and Training Project with [Asti Automation](https://astiautomation.com) 

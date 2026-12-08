@@ -7,19 +7,21 @@ author_profile: true
 
 Active Projects
 ------
-* Novel current control for climate neutral energy infrastructure (NOVETROL), Horizon Europe CL5-2024-D2-01, 2024-2027
+* Novel current control for climate neutral energy infrastructure (NOVETROL), Horizon Europe CL5-2024-D2-01, 2024-2027 [Project website](https://www.novetrol.eu)
 
+* [COBOTSVETMED](https://www.cobotsvetmed.eu) "Collaborative Robots Vocational Training in Algeria and Tunisia" Erasmus+ Capacity building in the field of Vocational Education and Training, 2026-2027 
+
+* Compact and efficient LLM for detection and anonymisation of personally identifiable information for the Romanian language with local infrastructure deployment (PIIRO), UEFISCDI Innovation Cheques, PN-IV-P7-7.1-CI-2025-0082.
+
+
+Finalised Projects
+------
 * Information Fusion of Multi-Vector Real-Time Data Streams for Energy Management in Emerging Power Grids (INFUSE), ERA-NET Smart Energy Systems (SES), Joint Call 2023, 2024 - 2026
 
 * FIWARE Driven Energy Communities for the Future (ECom4Future), ERA-NET Clean Energy Transition Partnership (CETP), 2023 - 2026 [Project website](https://ecom4future.eu)
 
 * Building Opportunities for SMEs Sustainable Entrepreneurship with Artificial Intelligence in Industry 5.0 (BOOST-AI), Erasmus+ Cooperation Partnerships in Higher Education, 2024-2026 [Project website](https://camis.pub.ro/boost-ai)
 
-* [COBOTSVETMED](https://www.cobotsvetmed.eu) "Collaborative Robots Vocational Training in Algeria and Tunisia" Erasmus+ Capacity building in the field of Vocational Education and Training, 2026-2027 
-
-
-Finalised Projects
-------
 * rEsilient and seLf-healed EleCTRical pOwer Nanogrid (ELECTRON), Grant No. 101021936, H2020-SU-DS-2020, 2021-2024 [Project website](https://electron-project.eu)
 
 * ERASMUS+ Capacity Building Project "Master of Engineering in Internet of Things" (IoTrain) 2020-2023 [Project website](https://www.iotrain.eu)

@@ -9,10 +9,12 @@ author_profile: true
 
 * [Georgiana Cretu](https://scholar.google.com/citations?user=08GG9QoAAAAJ)
 
-* [Mihai-Daniel Pavel](https://scholar.google.com/citations?hl=ro&user=pnQWHTAAAAAJ)
+* [Daniel Catalin Mitroi](https://ro.linkedin.com/in/catalin-mitroi)
 
-* [Ilie Daniel Gheorghe-Pop](https://scholar.google.com/citations?user=z0Yxzp4AAAAJ)
+* [Mihai-Daniel Pavel](https://scholar.google.com/citations?hl=ro&user=pnQWHTAAAAAJ)
 
 * [Marian Craioveanu](https://scholar.google.com/citations?user=kZceQ2MAAAAJ)
 
-* [Daniel Catalin Mitroi](https://ro.linkedin.com/in/catalin-mitroi)
+* [Sebastian Mesca](https://scholar.google.com/citations?user=1TsYv5sAAAAJ)
+
+* [Teodor-Lucian Ene](https://scholar.google.com/citations?user=ypl5u0gAAAAJ)
